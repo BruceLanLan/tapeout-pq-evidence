@@ -1,7 +1,7 @@
 {
  "chainId": 196,
  "upstream": "https://rpc.xlayer.tech",
- "forkBlock": 78362757,
+ "forkBlock": 78364056,
  "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
  "accounts": {
   "wots": {
@@ -9,16 +9,18 @@
    "address": "0x5f3f1dbd7b74c6b46e8c44f98792a1daf8d69154",
    "deployGas": 2991463,
    "direct": {
-    "gasUsed": 184331,
+    "gasUsed": 184463,
+    "estimateGas": 253777,
     "calldataBytes": 2660,
-    "costOKBAtBaseFee": 3.68662e-06
+    "costOKBAtBaseFee": 3.68926e-06
    },
    "aa": {
-    "handleOpsGas": 258403,
+    "handleOpsGas": 258355,
+    "estimateGas": 357336,
     "userOpSignatureBytes": 2496,
     "handleOpsCalldataBytes": 3236,
-    "accountPaidWei": 527007084212660,
-    "costOKBAtBaseFee": 5.16806e-06
+    "accountPaidWei": 527004158026798,
+    "costOKBAtBaseFee": 5.1671e-06
    }
   },
   "slh": {
@@ -26,16 +28,18 @@
    "address": "0x82e01223d51eb87e16a03e24687edf0f294da6f1",
    "deployGas": 3014190,
    "direct": {
-    "gasUsed": 981460,
+    "gasUsed": 994798,
+    "estimateGas": 1064112,
     "calldataBytes": 8228,
-    "costOKBAtBaseFee": 1.96292e-05
+    "costOKBAtBaseFee": 1.989596e-05
    },
    "aa": {
-    "handleOpsGas": 1042933,
+    "handleOpsGas": 1073938,
+    "estimateGas": 1172919,
     "userOpSignatureBytes": 8050,
     "handleOpsCalldataBytes": 8804,
-    "accountPaidWei": 1684148028350049,
-    "costOKBAtBaseFee": 2.085866e-05
+    "accountPaidWei": 1684141943081571,
+    "costOKBAtBaseFee": 2.147876e-05
    }
   },
   "t640": {
@@ -43,16 +47,18 @@
    "address": "0x7bc06c482dead17c0e297afbc32f6e63d3846650",
    "deployGas": 2991475,
    "direct": {
-    "gasUsed": 175068,
+    "gasUsed": 175119,
+    "estimateGas": 244433,
     "calldataBytes": 2660,
-    "costOKBAtBaseFee": 3.50136e-06
+    "costOKBAtBaseFee": 3.50238e-06
    },
    "aa": {
-    "handleOpsGas": 249137,
+    "handleOpsGas": 249227,
+    "estimateGas": 348208,
     "userOpSignatureBytes": 2496,
     "handleOpsCalldataBytes": 3236,
-    "accountPaidWei": 523650137019621,
-    "costOKBAtBaseFee": 4.98274e-06
+    "accountPaidWei": 523648976545769,
+    "costOKBAtBaseFee": 4.98454e-06
    }
   }
  },

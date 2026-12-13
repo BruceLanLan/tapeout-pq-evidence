@@ -32,37 +32,37 @@
  },
  "whyRounded": "Gas moves between runs (different leaf and salt per signature): in v5, up to about 120 for the tape-out and about 440 for verify-only. runs.json lists the committed runs; the two v5 runs give 377,800 / 151,085 / 144,965 and 377,684 / 150,969 / 145,401, and reports/v5.json fork.regression.pq_account_fork has a third (377,696 / 145,040).",
  "xlayer": {
-  "note": "2026-12-13. X Layer mainnet: local anvil fork (no transactions). X Layer testnet: read-only eth_call / eth_estimateGas against the public node https://testrpc.xlayer.tech, with the wrapper and account supplied as eth_call state overrides; nothing deployed, no transaction sent. Addresses of our contracts in these reports are local anvil addresses.",
+  "note": "2026-12-13. X Layer mainnet: local anvil fork (no transactions). X Layer testnet: read-only eth_call / eth_estimateGas against the public node https://testrpc.xlayer.tech, with the wrapper and account supplied as eth_call state overrides; nothing deployed, no transaction sent. Addresses of our contracts in these reports are local anvil addresses. Testnet gas: eth_estimateGas is a gas limit, not gas used; gas used = max(estimate - gap, EIP-7623 calldata floor), with the estimate-vs-used gap measured on the mainnet fork (identical for all three accounts). Correction 2026-12-13: the first upload listed the testnet estimates (343,604 / 414,771) as gas used.",
   "forkChecksPassed": {
    "value": 16,
-   "source": "scripts/xlayer_fork.py output (private code, commit b5e1b01)"
+   "source": "scripts/xlayer_fork.py output (private code, commit d2266b7)"
   },
   "testnetChecksPassed": {
-   "value": 14,
-   "source": "scripts/xlayer_pqc_testnet.py output (private code, commit b5e1b01)"
+   "value": 15,
+   "source": "scripts/xlayer_pqc_testnet.py output (private code, commit d2266b7)"
   },
   "slhDirectGasEvmVerifier": {
-   "value": 981460,
-   "tweet": "约 98 万",
+   "value": 994798,
+   "tweet": "约 99 万",
    "source": "reports/xlayer-fork.json accounts.slh.direct.gasUsed"
   },
   "slhDirectGasPrecompile": {
-   "value": 343604,
+   "value": 339710,
    "tweet": "约 34 万",
-   "source": "reports/xlayer-pqc-testnet.json directGasPrecompile"
+   "source": "reports/xlayer-pqc-testnet.json directGasUsedDerived (= directCalldataFloor)"
   },
   "slh4337GasEvmVerifier": {
-   "value": 1042933,
-   "tweet": "约 104 万",
+   "value": 1073938,
+   "tweet": "约 107 万",
    "source": "reports/xlayer-fork.json accounts.slh.aa.handleOpsGas"
   },
   "slh4337GasPrecompile": {
-   "value": 414771,
-   "tweet": "约 41 万",
-   "source": "reports/xlayer-pqc-testnet.json aaGasPrecompile"
+   "value": 347690,
+   "tweet": "约 35 万",
+   "source": "reports/xlayer-pqc-testnet.json aaGasUsedDerived (= aaCalldataFloor)"
   },
   "wots4337Gas": {
-   "value": 258403,
+   "value": 258355,
    "source": "reports/xlayer-fork.json accounts.wots.aa.handleOpsGas"
   },
   "precompile": {

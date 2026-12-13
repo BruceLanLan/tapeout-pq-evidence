@@ -3,13 +3,23 @@
  "chainId": 1952,
  "precompile": "0x786C617965720000000000000000000000000101",
  "clientVersion": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
- "block": 48673114,
+ "block": 48674325,
  "precompileCallTxGas": 340499,
  "wrapper": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
  "account": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
- "directGasPrecompile": 343604,
- "aaGasPrecompile": 414771,
+ "directEstimateGas": 343573,
+ "directCalldataFloor": 339710,
+ "aaEstimateGas": 414628,
+ "aaCalldataFloor": 347690,
  "userOpVerificationGasLimit": 300000,
- "directGasEvmVerifier(mainnetFork)": 981460,
- "aaGasEvmVerifier(mainnetFork)": 1042933
+ "estimateMinusUsedGap(mainnetFork)": {
+  "direct": 69314,
+  "aa": 98981
+ },
+ "directGasUsedDerived": 339710,
+ "aaGasUsedDerived": 347690,
+ "directExecutionGasDerived": 274259,
+ "aaExecutionGasDerived": 315647,
+ "directGasEvmVerifier(mainnetFork)": 994798,
+ "aaGasEvmVerifier(mainnetFork)": 1073938
 }
