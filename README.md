@@ -4,9 +4,9 @@
 
 **这是什么。** 这是 [TapeOut](https://tapeout.net) 协议（BNB 智能链）的抗量子实验数据。TapeOut 冻结的核心只认 `msg.sender`，自己从不验签，所以抗量子能力可以从外面加：持有者把晶体管转进一个只认哈希签名（WOTS+C，只用 keccak，不用椭圆曲线）的合约账户，再由这个账户通过原样的 TapeOut 处理器流片。这里的数据测的是这样做要多花多少 gas，以及能不能挡住 18 种攻击。只放数据，不含源码和字节码。
 
-Research prototype · local BSC fork only · not audited by any third party (internal self-review only) · test keys · 0 mainnet transactions · no token · personal research, not an official TapeOut product.
+Research prototype · local BSC fork (plus, since 2026-12-13, a local X Layer mainnet fork and read-only calls to the public X Layer testnet node) · not audited by any third party (internal self-review only) · test keys · 0 mainnet transactions · no token · personal research, not an official TapeOut product.
 
-研究原型 · 只在本地 BSC 分叉上 · 未经第三方审计（只做过内部自审）· 测试密钥 · 主网 0 笔 · 无代币 · 个人研究，非 TapeOut 官方。
+研究原型 · 本地 BSC 分叉（2026-12-13 起另有 X Layer 主网本地分叉和对 X Layer 测试网公共节点的只读调用）· 未经第三方审计（只做过内部自审）· 测试密钥 · 主网 0 笔 · 无代币 · 个人研究，非 TapeOut 官方。
 
 ## Files / 文件
 
@@ -23,6 +23,9 @@ Research prototype · local BSC fork only · not audited by any third party (int
 | `reports/slh-primary.json` | SLH-DSA verifier vs WOTS+C, direct and via 4337. SLH-DSA 验证器对照。 |
 | `reports/v4-vs-v3.json`, `reports/v5.json` | Contract version comparisons. 合约版本对比。 |
 | `reports/gas-variants.json` | Parameter variants measured in forge. forge 里测的参数变体。 |
+| `reports/xlayer-fork.json` | X Layer mainnet, local fork (block 78,362,757): the same three accounts unchanged, direct and via ERC-4337; X Layer has no L1 data fee. X Layer 主网本机分叉：同样三种账户原样跑通，直接执行和 4337。 |
+| `reports/xlayer-pqc-testnet.json` | X Layer testnet (chain 1952): the SLH-DSA key verified by X Layer's native SLH-DSA precompile through a fixed wrapper, read-only calls to the public node. X Layer 测试网：SLH-DSA 钥匙经包装合约由 X Layer 原生预编译验证，只读调用公共节点。 |
+| `xlayer/slh-sample-input.hex` | One 7,920-byte precompile input (pk ‖ msg ‖ sig, test key) signed by our signer; you can check it yourself, see below. 一份 7,920 字节的预编译输入，可自己核对，见下。 |
 | `VERSION` | Commit and tree of the (private) experiment code that last wrote `reports/pq-account.json`. 最后一次写出账户报告的实验代码版本（私有仓库）。 |
 | `SHA256SUMS` | SHA-256 of the other files here. 其余文件的 SHA-256。 |
 
@@ -38,6 +41,14 @@ Each signature uses a different one-time leaf and a different salt, so the calld
 2. **Every number has a source**: each value in `data.json` names its field in `reports/*.json`; the fork reports record the BSC block they ran at (`pq-kzg.json` and `gas-variants.json` are forge-only and have no block).
 3. **Public contracts**: the EntryPoint, PoD, BEM and reference-circuit addresses in the reports are the public mainnet contracts; you can look them up.
 
+4. **X Layer precompile, yourself** (no key, no account): send the sample input to X Layer testnet's SLH-DSA precompile; `0x…01` means the signature verified. Flip any byte and it returns `0x…00`.
+
+   ```bash
+   curl -s -H 'content-type: application/json' https://testrpc.xlayer.tech --data "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_call\",\"params\":[{\"to\":\"0x786C617965720000000000000000000000000101\",\"data\":\"$(tr -d '\n' < xlayer/slh-sample-input.hex)\"},\"latest\"]}"
+   ```
+
+   X Layer 预编译自己核对（不用钥匙、不用账户）：把样例输入发给 X Layer 测试网的 SLH-DSA 预编译，返回 `0x…01` 即验证通过；改任意一个字节返回 `0x…00`。预编译只在 X Layer 测试网（[okx/xlayer-sdk](https://github.com/okx/xlayer-sdk)），主网未上线。
+
 ## What was removed / 脱敏说明
 
 - **Not published**: two reports that involve third parties' accounts. 涉及第三方账户的两份报告不公开。
@@ -47,7 +58,7 @@ Each signature uses a different one-time leaf and a different salt, so the calld
 ## What you cannot check / 核对不了的
 
 - The contract and signer sources are not public, so you cannot rerun the fork yourself. 源码未公开，无法自己重跑。
-- All on-chain tests ran on a local anvil fork of BSC with test keys; nothing was sent to a real network. 全部在本地分叉上，测试密钥，没有上链。
+- The fork tests ran on local anvil forks (BSC, X Layer) with test keys; the X Layer testnet checks are read-only calls (eth_call with state overrides), nothing deployed on X Layer and no transaction sent there. 分叉测试都在本地（BSC、X Layer），测试密钥；X Layer 测试网只做只读调用，没有部署、没有发交易。
 - Not audited by any third party; findings from our internal self-review are not a substitute. 未经第三方审计，内部自审不能替代审计。
 
 Nothing here is investment advice. 本仓库不构成任何投资建议。

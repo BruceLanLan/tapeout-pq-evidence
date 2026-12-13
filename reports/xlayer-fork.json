@@ -1,0 +1,68 @@
+{
+ "chainId": 196,
+ "upstream": "https://rpc.xlayer.tech",
+ "forkBlock": 78362757,
+ "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+ "accounts": {
+  "wots": {
+   "contract": "PqAccount",
+   "address": "0x5f3f1dbd7b74c6b46e8c44f98792a1daf8d69154",
+   "deployGas": 2991463,
+   "direct": {
+    "gasUsed": 184331,
+    "calldataBytes": 2660,
+    "costOKBAtBaseFee": 3.68662e-06
+   },
+   "aa": {
+    "handleOpsGas": 258403,
+    "userOpSignatureBytes": 2496,
+    "handleOpsCalldataBytes": 3236,
+    "accountPaidWei": 527007084212660,
+    "costOKBAtBaseFee": 5.16806e-06
+   }
+  },
+  "slh": {
+   "contract": "PqAccount",
+   "address": "0x82e01223d51eb87e16a03e24687edf0f294da6f1",
+   "deployGas": 3014190,
+   "direct": {
+    "gasUsed": 981460,
+    "calldataBytes": 8228,
+    "costOKBAtBaseFee": 1.96292e-05
+   },
+   "aa": {
+    "handleOpsGas": 1042933,
+    "userOpSignatureBytes": 8050,
+    "handleOpsCalldataBytes": 8804,
+    "accountPaidWei": 1684148028350049,
+    "costOKBAtBaseFee": 2.085866e-05
+   }
+  },
+  "t640": {
+   "contract": "PqAccountT640",
+   "address": "0x7bc06c482dead17c0e297afbc32f6e63d3846650",
+   "deployGas": 2991475,
+   "direct": {
+    "gasUsed": 175068,
+    "calldataBytes": 2660,
+    "costOKBAtBaseFee": 3.50136e-06
+   },
+   "aa": {
+    "handleOpsGas": 249137,
+    "userOpSignatureBytes": 2496,
+    "handleOpsCalldataBytes": 3236,
+    "accountPaidWei": 523650137019621,
+    "costOKBAtBaseFee": 4.98274e-06
+   }
+  }
+ },
+ "entryPointCodeHash": "8db5ff695839d655407cc8490bb7a5d82337a86a6b39c3f0258aa6c3b582fc58",
+ "baseFeeScalar()": 0,
+ "blobBaseFeeScalar()": 0,
+ "l1FeeScalarsZero": true,
+ "baseFeePerGas": 20000000,
+ "verifier": {
+  "address": "0x1291be112d480055dafd8a610b7d1e203891c274",
+  "deployGas": 314762
+ }
+}
