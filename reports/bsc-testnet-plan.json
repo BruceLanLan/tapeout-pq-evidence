@@ -1,0 +1,215 @@
+{
+ "network": "BSC testnet",
+ "chainId": 97,
+ "date": "2026-12-23",
+ "explorer": "https://testnet.bscscan.com/tx/",
+ "accounts": {
+  "P": "0xe1898D1D08CC3B83217232B2045b4c335Baf47e1",
+  "Q": "0xB05008d26A23563F81C33731d0c6999346a1DFf4"
+ },
+ "evmVerifier": "0x92369002b381a9d5791282757926108c2199de3b",
+ "deployer": "0xaa50e3F62c818F4bB9355Eb9eE6697cf16b16d63",
+ "wotsTreeHeight": 8,
+ "recoveryDelaySeconds": 259200,
+ "successfulTransactions": 21,
+ "steps": {
+  "P_deploy": {
+   "tx": "0x722f6babad9990b4783c50ae7b97ac88d5713b2aa197abf18a7827c5daa48d2e",
+   "block": 150104303,
+   "gasUsed": 3014227,
+   "address": "0xe1898D1D08CC3B83217232B2045b4c335Baf47e1"
+  },
+  "P_accept": {
+   "note": "P: ACCEPT"
+  },
+  "P_direct": {
+   "tx": "0x09d92d15e3aebb7bdd7fd034dc068395da947483d5b21d97911d347aa5439a8e",
+   "block": 150104414,
+   "gasUsed": 172377,
+   "leaf": 0,
+   "epoch": 0,
+   "calldataBytes": 2660,
+   "note": "pays 0.0001; replay refused"
+  },
+  "P_4337": {
+   "tx": "0x973452f2ef9df0768340ee48b8c7f0e6e69e9337dcf7914ae1056c4c9843ce89",
+   "block": 150104432,
+   "gasUsed": 239549,
+   "leaf": 1,
+   "note": "handleOps, bundled by the deployer"
+  },
+  "P_watch_base": {
+   "note": "monitor exit 0"
+  },
+  "P_recovery1": {
+   "tx": "0x56ec1c050a39ca001a491c0f4230a57ea95448c8762b216c69e6ac27f00b3ec5",
+   "block": 150104499,
+   "gasUsed": 1197832,
+   "calldataBytes": 10692,
+   "readyAt": 1798266765,
+   "note": "pending; early finalize refused"
+  },
+  "P_watch_alert": {
+   "note": "monitor exit 1"
+  },
+  "P_veto": {
+   "tx": "0x8fdc5922b2305319e1e42bfe45f75de36d7e5a6c39be7deb51b64e65c3eb151d",
+   "block": 150104570,
+   "gasUsed": 196094,
+   "leaf": 2,
+   "epoch": 0,
+   "calldataBytes": 2756,
+   "note": "recovery 1 cancelled"
+  },
+  "P_rotate": {
+   "tx": "0x5686375628dcb4963579c6b2e2388605a5c5f8090abd0ac8d18e3b8c08a7e41f",
+   "block": 150104590,
+   "gasUsed": 327445,
+   "leaf": 3,
+   "epoch": 0,
+   "calldataBytes": 5188,
+   "note": "epoch 1"
+  },
+  "P_direct_new_key": {
+   "tx": "0xf452ace1ce867a6754f2b99e4e6a316c7ca46b306a2c5ed72947362f036b3367",
+   "block": 150104609,
+   "gasUsed": 155427,
+   "leaf": 1,
+   "epoch": 1,
+   "calldataBytes": 2660,
+   "note": "pays 0.0001; replay refused"
+  },
+  "P_watch_rebase": {
+   "note": "monitor exit 1"
+  },
+  "P_recovery2": {
+   "tx": "0xcf35711f0f5019b4f1810fe1b858dac89713b1946bbccfc221dc17ef07fd2e6d",
+   "block": 150104682,
+   "gasUsed": 2867407,
+   "calldataBytes": 18596,
+   "readyAt": 1798266848,
+   "note": "pending; early finalize refused"
+  },
+  "P_watch_alert2": {
+   "note": "monitor exit 1"
+  },
+  "Q_deploy": {
+   "tx": "0xb062097ddaef6dc49178c04b1b10ed4155a8e34f6702f09c5cfb3cd8242a063d",
+   "block": 150104752,
+   "gasUsed": 3014239,
+   "address": "0xB05008d26A23563F81C33731d0c6999346a1DFf4"
+  },
+  "Q_accept": {
+   "note": "Q: ACCEPT"
+  },
+  "Q_wrap_slh": {
+   "tx": "0x4a57a4584d1a6a16f1a229c71d215fb5c43b6696bef58f5bad398e86593b2bba",
+   "block": 150104861,
+   "gasUsed": 157554,
+   "address": "0x17E4bD548dd71C5f3FCC028FD3E934973F84162F"
+  },
+  "Q_wrap_ml": {
+   "tx": "0x27bc30bc3bbc826635bf683d10e17bb98c82a4c755d685bc2a79db06eaf06a3e",
+   "block": 150104874,
+   "gasUsed": 157554,
+   "address": "0x87D3cc11Fc7176737Ad1404554791fe81e3F42AA"
+  },
+  "Q_hybrid_verifier": {
+   "tx": "0xeecc2e1568395821bca39dd9a3557f85d6ea51db45fd331635945151bbd50519",
+   "block": 150105002,
+   "gasUsed": 445140,
+   "address": "0x34D19bbcAeBb2Db318e85868ed317a471Ae7Abb2"
+  },
+  "Q_rotate_slh": {
+   "tx": "0x9bc362f4a0df87290daa3a4742a2dc359dcb4c8a5d00e492089fc9a4390d0b02",
+   "block": 150105024,
+   "gasUsed": 449957,
+   "leaf": 0,
+   "epoch": 0,
+   "calldataBytes": 10756,
+   "note": "epoch 1"
+  },
+  "Q_direct_slh": {
+   "tx": "0x64a6a575c6bcf37d48dce586f3992b41416b85577289f08cef3b722aa8e016a4",
+   "block": 150105049,
+   "gasUsed": 340460,
+   "leaf": 1,
+   "epoch": 1,
+   "calldataBytes": 8228,
+   "note": "pays 0.0001; replay refused"
+  },
+  "Q_4337_slh": {
+   "tx": "0x56d404f046a5802243769035f414efc099fc7b2006f128d42ddc373c2febe3df",
+   "block": 150105073,
+   "gasUsed": 348440,
+   "leaf": 2,
+   "note": "handleOps, bundled by the deployer"
+  },
+  "Q_rotate_ml": {
+   "tx": "0xe9a51867588d384d0422d4272a32816a7a1a5812daf914a97d6707f31d21141e",
+   "block": 150105097,
+   "gasUsed": 553850,
+   "leaf": 3,
+   "epoch": 1,
+   "calldataBytes": 13700,
+   "note": "epoch 2"
+  },
+  "Q_direct_ml": {
+   "tx": "0xe8cf9737eb69f4678ec3964fd4b8ba489f74714dea3592a5dea2b41f297cc407",
+   "block": 150105118,
+   "gasUsed": 235200,
+   "leaf": 1,
+   "epoch": 2,
+   "calldataBytes": 5604,
+   "note": "pays 0.0001; replay refused"
+  },
+  "Q_4337_ml": {
+   "tx": "0x99be49dcc4c5694f9b16cbb0f6472109e586e6a7f5ebba2f56989ac4bdf06a6f",
+   "block": 150105323,
+   "gasUsed": 243450,
+   "leaf": 2,
+   "note": "handleOps, bundled by the deployer"
+  },
+  "Q_rotate_hybrid": {
+   "tx": "0x7bd9f86cd3fc5bdc4582ae5f13285e617dfb9000662e58c62d5495459fb509a3",
+   "block": 150105344,
+   "gasUsed": 544040,
+   "leaf": 3,
+   "epoch": 2,
+   "calldataBytes": 13508,
+   "note": "epoch 3"
+  },
+  "Q_direct_hybrid": {
+   "tx": "0x83e2367b229d1f9c4329ffcbc98a8c587fc05dc4e529887aa57badaea4df9c78",
+   "block": 150105363,
+   "gasUsed": 331130,
+   "leaf": 1,
+   "epoch": 3,
+   "calldataBytes": 8036,
+   "note": "pays 0.0001; replay refused"
+  },
+  "Q_4337_hybrid": {
+   "tx": "0xfb43c3cfa6ea6d40fa4a10226714f26128e35004a4a8cdc44467ea37f8fa2303",
+   "block": 150105380,
+   "gasUsed": 339470,
+   "leaf": 2,
+   "note": "handleOps, bundled by the deployer"
+  }
+ },
+ "failed": [
+  {
+   "step": "Q_4337_ml, first attempt",
+   "tx": "0x00d2d7a87dcecf3cfd21018b9ce8b88eeae3894c9cabf70791751b0dd107e348",
+   "block": 150105138,
+   "gasUsed": 243630,
+   "error": "AA25 invalid account nonce",
+   "cause": "The EntryPoint keeps one sequence per nonce key (= leaf number) and does not reset it when the account changes keys. Leaf 2 had been used through 4337 by the previous key; the script sent sequence 0. Fixed in the script (read getNonce first, simulate before sending)."
+  }
+ ],
+ "notDone": [
+  "finalize of recovery 2 (earliest 2026-12-26 14:34:08 UTC+8)",
+  "third-party bundler",
+  "hardware signer / remote witnesses",
+  "mainnet"
+ ]
+}
